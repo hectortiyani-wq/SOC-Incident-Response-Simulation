@@ -12,6 +12,14 @@ A portfolio of three simulated SOC shifts completed during cybersecurity trainin
 | [Wednesday Day Watch](investigations/Shift-02-Account-Compromise.md) | Account compromise and data exfiltration | Authentication, lateral movement, impact assessment |
 | [Thursday Handover](investigations/Shift-03-Ransomware-and-Insider-Threats.md) | Ransomware and insider threats | Cross-shift correlation, containment and recovery |
 
+## Supporting analysis
+
+- [Incident timelines](analysis/Incident-Timelines.md) — selected chronological observations and investigative conclusions.
+- [Cross-shift correlation](analysis/Cross-Shift-Correlation.md) — visual relationship between unresolved compromise and the later ransomware incident.
+- [Impact and response matrix](analysis/Impact-and-Response-Matrix.md) — reported scope, data transfer volumes, benign alert classification and recommended controls.
+
+These analytical artefacts are derived from the original training reports. They are not raw telemetry or original assessment screenshots.
+
 ## Investigative approach
 
 - Correlate available authentication, endpoint, network and file activity.
